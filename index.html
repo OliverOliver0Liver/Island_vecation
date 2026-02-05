@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Island Vacation Escape</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <h1 class="logo">Island Vacation</h1>
+        <a class="btn btn-small" href="#booking">Book Now</a>
+      </nav>
+      <div class="hero-content">
+        <p class="tag">Your Tropical Getaway Starts Here</p>
+        <h2>Discover Paradise in Crystal Waters</h2>
+        <p>
+          Escape to sun-kissed beaches, luxury stays, and unforgettable island
+          adventures curated just for you.
+        </p>
+        <a class="btn" href="#packages">Explore Packages</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="packages" class="section">
+        <h3>Popular Packages</h3>
+        <div class="cards">
+          <article class="card">
+            <h4>Romantic Retreat</h4>
+            <p>5 nights in an overwater villa with spa and sunset cruise.</p>
+            <p class="price">$1,499 / couple</p>
+          </article>
+          <article class="card">
+            <h4>Family Adventure</h4>
+            <p>7 nights with snorkeling, island tours, and beach activities.</p>
+            <p class="price">$2,299 / family</p>
+          </article>
+          <article class="card">
+            <h4>Solo Recharge</h4>
+            <p>4 nights of yoga, wellness treatments, and oceanfront dining.</p>
+            <p class="price">$999 / traveler</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="booking" class="section section-booking">
+        <h3>Plan Your Island Vacation</h3>
+        <form class="booking-form" id="bookingForm">
+          <label>
+            Name
+            <input type="text" id="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" id="email" required />
+          </label>
+          <label>
+            Travelers
+            <input type="number" id="travelers" min="1" max="12" value="2" required />
+          </label>
+          <label>
+            Package
+            <select id="package" required>
+              <option value="Romantic Retreat">Romantic Retreat</option>
+              <option value="Family Adventure">Family Adventure</option>
+              <option value="Solo Recharge">Solo Recharge</option>
+            </select>
+          </label>
+          <button class="btn" type="submit">Request My Quote</button>
+        </form>
+        <p id="confirmation" class="confirmation" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Island Vacation. Paradise awaits.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

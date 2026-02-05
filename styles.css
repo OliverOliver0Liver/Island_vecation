@@ -1,0 +1,151 @@
+:root {
+  --bg: #f3fbff;
+  --deep: #084f8d;
+  --accent: #12a4d9;
+  --accent-dark: #0a7da6;
+  --text: #16324f;
+  --card: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  color: var(--text);
+  background: linear-gradient(180deg, #e8f8ff 0%, var(--bg) 100%);
+}
+
+.hero {
+  min-height: 80vh;
+  padding: 2rem 8vw;
+  color: white;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.2), transparent 40%),
+    radial-gradient(circle at 80% 30%, rgba(255, 255, 255, 0.15), transparent 45%),
+    linear-gradient(125deg, rgba(8, 79, 141, 0.92), rgba(18, 164, 217, 0.82));
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.hero-content {
+  max-width: 620px;
+  margin-top: 6rem;
+}
+
+.hero h2 {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  margin: 0.6rem 0 1rem;
+}
+
+.tag {
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  opacity: 0.95;
+}
+
+.section {
+  padding: 4rem 8vw;
+}
+
+.section h3 {
+  margin-top: 0;
+  font-size: 2rem;
+  color: var(--deep);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 1rem;
+  padding: 1.2rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.price {
+  color: var(--accent-dark);
+  font-weight: 700;
+}
+
+.section-booking {
+  background: #ffffff;
+}
+
+.booking-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.booking-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-weight: 600;
+}
+
+input,
+select,
+button {
+  font: inherit;
+}
+
+input,
+select {
+  border: 1px solid #c5dced;
+  border-radius: 0.6rem;
+  padding: 0.65rem 0.75rem;
+}
+
+.btn {
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 999px;
+  text-decoration: none;
+  display: inline-block;
+  padding: 0.75rem 1.4rem;
+  font-weight: 600;
+  transition: 0.2s ease;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--accent-dark);
+  transform: translateY(-1px);
+}
+
+.btn-small {
+  padding: 0.6rem 1.1rem;
+}
+
+.confirmation {
+  min-height: 1.6rem;
+  margin-top: 1rem;
+  font-weight: 600;
+  color: var(--deep);
+}
+
+.footer {
+  text-align: center;
+  padding: 1.3rem;
+  background: #07355e;
+  color: white;
+}
